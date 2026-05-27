@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aghaz NGO | Youth-Led Environmental Movement in Bangalore</title>
+    <meta name="description" content="Aghaz is a youth-led environmental organization founded by teenagers in Bangalore, fighting pollution, planting trees, and cleaning up communities. Empowering communities for a beginning.">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    
+    <!-- Design Fonts & Icon Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="assets/logo.png" alt="Aghaz NGO Logo" class="logo-img" id="nav-logo-img">
+                <span class="logo-text">AGHAZ <span class="logo-subtext">NGO</span></span>
+            </a>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#problem" class="nav-link">Crisis</a></li>
+                <li class="nav-item"><a href="#causes" class="nav-link">Causes</a></li>
+                <li class="nav-item"><a href="#donate" class="nav-link">Donate</a></li>
+                <li class="nav-item"><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="#donate" class="btn-primary nav-cta">Donate Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Canvas Particles & Gradient Mesh -->
+    <header class="hero-section" id="home">
+        <!-- Canvas for particle background -->
+        <canvas id="particle-canvas" class="particle-canvas"></canvas>
+        <div class="gradient-mesh"></div>
+        
+        <div class="hero-container">
+            <div class="hero-content reveal-fade-up">
+                <div class="hero-badge"><span class="badge-dot"></span> Youth-Led Activism | Est. 2025</div>
+                <h1 class="hero-title">Bangalore Is Choking. <br><span class="gradient-text text-glow">We're Fighting Back.</span></h1>
+                <p class="hero-subtext">
+                    A youth-led movement founded by teenagers to restore clean air, clean water, and green spaces in our city. 
+                    We got tired of waiting. We started doing.
+                </p>
+                <div class="hero-actions">
+                    <a href="volunteer.html" class="btn-primary glow-pulse"><i class="fa-solid fa-seedling"></i> Join the Movement</a>
+                    <a href="#donate" class="btn-secondary"><i class="fa-solid fa-hand-holding-heart"></i> Donate Now</a>
+                </div>
+            </div>
+            
+            <!-- Animated Stats Row on Scroll -->
+            <div class="stats-row glass-panel reveal-fade-up" id="stats-counter-row">
+                <div class="stat-item">
+                    <div class="stat-icon-wrapper"><i class="fa-solid fa-tree"></i></div>
+                    <div class="stat-number" data-target="2450">0</div>
+                    <div class="stat-label">Trees Planted</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon-wrapper"><i class="fa-solid fa-users"></i></div>
+                    <div class="stat-number" data-target="320">0</div>
+                    <div class="stat-label">Volunteers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon-wrapper"><i class="fa-solid fa-person-digging"></i></div>
+                    <div class="stat-number" data-target="42">0</div>
+                    <div class="stat-label">Drives Conducted</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon-wrapper"><i class="fa-solid fa-trash-can"></i></div>
+                    <div class="stat-number" data-target="8700">0</div>
+                    <div class="stat-label">Kg Waste Collected</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator">
+            <a href="#about" aria-label="Scroll Down"><i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </header>
+
+    <!-- About Section: Split layout, story & teen founders -->
+    <section class="about-section" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                
+                <!-- Left: Text & Story -->
+                <div class="about-content reveal-fade-up">
+                    <div class="section-tag">Who We Are</div>
+                    <h2 class="section-title">We are Aghaz — Urdu for <span class="accent-text">"Beginning"</span>.</h2>
+                    <p class="about-lead">
+                        A group of Bangalore teenagers who got tired of waiting for adults to fix our city. So in 2025, we started.
+                    </p>
+                    <p class="about-text">
+                        Aghaz is a youth-led environmental organization fighting the rapid degradation of Bangalore's ecosystem. 
+                        We organize on-ground tree plantation campaigns, clean lakes, train households in waste segregation, and 
+                        empower our peers. We aren't backed by large corporations, and we're not yet formally recognized. We are 
+                        just a generation fighting for our future.
+                    </p>
+                    
+                    <!-- Bullet Cards -->
+                    <div class="highlight-grid">
+                        <div class="highlight-card">
+                            <span class="highlight-num">2025</span>
+                            <span class="highlight-desc">Founded by Teenagers</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-num">100%</span>
+                            <span class="highlight-desc">Youth-Led & Powered</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-num">Zero</span>
+                            <span class="highlight-desc">Corporate Bureaucracy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right: Custom Dynamic Graphic or Lottie Mockup -->
+                <div class="about-visual reveal-fade-up">
+                    <div class="illustration-container glass-panel">
+                        <!-- Custom Animated SVG Graphic -->
+                        <svg viewBox="0 0 500 500" class="organic-svg" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background shapes -->
+                            <defs>
+                                <radialGradient id="green-glow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#00b894" stop-opacity="0.3"/>
+                                    <stop offset="100%" stop-color="#080f0c" stop-opacity="0"/>
+                                </radialGradient>
+                                <linearGradient id="leaf-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#00b894"/>
+                                    <stop offset="100%" stop-color="#0d4a3a"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="250" cy="250" r="200" fill="url(#green-glow)"/>
+                            <!-- Sprouting seed animated nodes -->
+                            <path class="svg-branch" d="M250,420 Q240,300 230,220 T210,100" fill="none" stroke="#1a6b52" stroke-width="4" stroke-linecap="round"/>
+                            <path class="svg-branch" d="M245,280 Q290,240 310,180" fill="none" stroke="#1a6b52" stroke-width="3" stroke-linecap="round"/>
+                            <path class="svg-branch" d="M235,330 Q180,290 150,250" fill="none" stroke="#1a6b52" stroke-width="3" stroke-linecap="round"/>
+                            
+                            <!-- Leaves -->
+                            <path class="svg-leaf" d="M210,100 C190,80 180,50 210,30 C240,50 230,80 210,100 Z" fill="url(#leaf-grad)"/>
+                            <path class="svg-leaf" d="M310,180 C330,175 350,150 335,130 C310,140 305,165 310,180 Z" fill="url(#leaf-grad)"/>
+                            <path class="svg-leaf" d="M150,250 C130,250 115,225 130,205 C150,215 150,235 150,250 Z" fill="url(#leaf-grad)"/>
+                            
+                            <!-- Floating nodes of clean water & air -->
+                            <circle class="svg-pulse-dot" cx="210" cy="30" r="8" fill="#f5a623" />
+                            <circle class="svg-pulse-dot" cx="335" cy="130" r="6" fill="#00b894" />
+                            <circle class="svg-pulse-dot" cx="130" cy="205" r="5" fill="#f0f7f4" />
+                        </svg>
+                        
+                        <div class="founding-badge">
+                            <span class="badge-title">EST. 2025</span>
+                            <p>Created by school friends in Bangalore</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <!-- Founders Sub-section -->
+            <div class="team-showcase reveal-fade-up">
+                <h3 class="team-title text-center">Teenage Core Team</h3>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="avatar-wrapper">
+                            <div class="avatar-gradient"></div>
+                            <span class="avatar-initials">ZA</span>
+                        </div>
+                        <h4>Zainab Ahmed</h4>
+                        <p class="role">Founding Member & Drives Lead</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar-wrapper">
+                            <div class="avatar-gradient"></div>
+                            <span class="avatar-initials">AK</span>
+                        </div>
+                        <h4>Arya Kulkarni</h4>
+                        <p class="role">Plantation & Logistics Coordinator</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar-wrapper">
+                            <div class="avatar-gradient"></div>
+                            <span class="avatar-initials">KS</span>
+                        </div>
+                        <h4>Kabir Sharma</h4>
+                        <p class="role">School Outreach & Campaigns</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="avatar-wrapper">
+                            <div class="avatar-gradient"></div>
+                            <span class="avatar-initials">NM</span>
+                        </div>
+                        <h4>Neha M.</h4>
+                        <p class="role">Volunteer Hub & Tech Manager</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem (Bangalore's Crisis) -->
+    <section class="problem-section" id="problem">
+        <div class="section-container">
+            <div class="section-header text-center reveal-fade-up">
+                <div class="section-tag tag-alert">The Reality</div>
+                <h2 class="section-title">Bangalore is in a Crisis</h2>
+                <p class="section-subtitle">
+                    Once the "Garden City," Bangalore is rapidly dying due to concrete expansion, waste dumping, and toxic emissions. Here are the facts:
+                </p>
+            </div>
+            
+            <div class="problem-grid reveal-stagger">
+                <!-- Air Pollution Card -->
+                <div class="problem-card glass-panel">
+                    <div class="problem-icon"><i class="fa-solid fa-wind"></i></div>
+                    <h3>Air Pollution</h3>
+                    <p class="problem-stat">150+ AQI</p>
+                    <p class="problem-text">
+                        Bangalore's air quality routinely drops to unhealthy levels, particularly around outer ring roads and tech corridors, causing respiratory issues in kids.
+                    </p>
+                    <div class="stat-progress-bar">
+                        <div class="stat-progress-fill bg-red" style="width: 75%"></div>
+                    </div>
+                    <span class="stat-threshold">75% Above Safe Limits</span>
+                </div>
+                
+                <!-- Water Pollution Card -->
+                <div class="problem-card glass-panel">
+                    <div class="problem-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h3>Water Pollution</h3>
+                    <p class="problem-stat">Toxic Lakes</p>
+                    <p class="problem-text">
+                        Over 85% of Bangalore's remaining lakes are polluted with domestic sewage and industrial waste. Varthur and Bellandur lakes are notorious for spitting toxic foam.
+                    </p>
+                    <div class="stat-progress-bar">
+                        <div class="stat-progress-fill bg-teal" style="width: 85%"></div>
+                    </div>
+                    <span class="stat-threshold">85% Lake Pollution Level</span>
+                </div>
+                
+                <!-- Waste & Garbage Card -->
+                <div class="problem-card glass-panel">
+                    <div class="problem-icon"><i class="fa-solid fa-trash"></i></div>
+                    <h3>Garbage & Waste</h3>
+                    <p class="problem-stat">5000+ Tons</p>
+                    <p class="problem-text">
+                        The city generates over 5,000 tons of solid municipal waste daily. More than 40% of it is dumped illegally in open layouts, vacant plots, and storm drains.
+                    </p>
+                    <div class="stat-progress-bar">
+                        <div class="stat-progress-fill bg-orange" style="width: 60%"></div>
+                    </div>
+                    <span class="stat-threshold">60% Unsegregated Landfill Load</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do (Causes/Programs) -->
+    <section class="causes-section" id="causes">
+        <div class="section-container">
+            <div class="section-header text-center reveal-fade-up">
+                <div class="section-tag">Our Action Plan</div>
+                <h2 class="section-title">What We Do to Fight Back</h2>
+                <p class="section-subtitle">
+                    We don't write letters that get ignored. We organize physical, high-impact weekend operations across Bangalore.
+                </p>
+            </div>
+            
+            <div class="causes-grid reveal-stagger">
+                
+                <!-- Initiative Card 1 -->
+                <div class="cause-card glass-panel">
+                    <div class="cause-img-placeholder cause-img-1">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <div class="cause-body">
+                        <h3>🌳 Tree Plantation Drives</h3>
+                        <p class="cause-text">
+                            Planting native trees (Neem, Honge, Peepal) in deforested areas, lakesides, and layout borders. We monitor them for 2 years to ensure survival.
+                        </p>
+                        
+                        <!-- Progress Bar -->
+                        <div class="cause-progress-wrapper">
+                            <div class="cause-progress-label">
+                                <span>Goal: 5,000 Trees</span>
+                                <strong>2,450 Planted</strong>
+                            </div>
+                            <div class="cause-progress-bar">
+                                <div class="cause-progress-fill" style="width: 49%"></div>
+                            </div>
+                            <span class="cause-percentage">49% Completed</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Initiative Card 2 -->
+                <div class="cause-card glass-panel">
+                    <div class="cause-img-placeholder cause-img-2">
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+                    <div class="cause-body">
+                        <h3>🚮 Community Cleanups</h3>
+                        <p class="cause-text">
+                            Clearing blackspots and piles of garbage dumped in neighborhood streets and sorting it for recycling. Making the locality clean again.
+                        </p>
+                        
+                        <!-- Progress Bar -->
+                        <div class="cause-progress-wrapper">
+                            <div class="cause-progress-label">
+                                <span>Goal: 100 Campaigns</span>
+                                <strong>42 Conducted</strong>
+                            </div>
+                            <div class="cause-progress-bar">
+                                <div class="cause-progress-fill" style="width: 42%"></div>
+                            </div>
+                            <span class="cause-percentage">42% Completed</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Initiative Card 3 -->
+                <div class="cause-card glass-panel">
+                    <div class="cause-img-placeholder cause-img-3">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div class="cause-body">
+                        <h3>📣 Awareness Workshops</h3>
+                        <p class="cause-text">
+                            Going to schools and colleges across Bangalore to sensitize students on local pollution indices, sustainable lifestyles, and environment kits.
+                        </p>
+                        
+                        <!-- Progress Bar -->
+                        <div class="cause-progress-wrapper">
+                            <div class="cause-progress-label">
+                                <span>Goal: 30 Schools</span>
+                                <strong>18 Workshops Done</strong>
+                            </div>
+                            <div class="cause-progress-bar">
+                                <div class="cause-progress-fill" style="width: 60%"></div>
+                            </div>
+                            <span class="cause-percentage">60% Completed</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Initiative Card 4 -->
+                <div class="cause-card glass-panel">
+                    <div class="cause-img-placeholder cause-img-4">
+                        <i class="fa-solid fa-arrows-spin"></i>
+                    </div>
+                    <div class="cause-body">
+                        <h3>♻️ Waste Segregation</h3>
+                        <p class="cause-text">
+                            Educating apartments and individual homes in dry, wet, and hazardous waste separation. Setting up local composting pits for green waste.
+                        </p>
+                        
+                        <!-- Progress Bar -->
+                        <div class="cause-progress-wrapper">
+                            <div class="cause-progress-label">
+                                <span>Goal: 500 Households</span>
+                                <strong>190 Coached</strong>
+                            </div>
+                            <div class="cause-progress-bar">
+                                <div class="cause-progress-fill" style="width: 38%"></div>
+                            </div>
+                            <span class="cause-percentage">38% Completed</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Crowdfunding / Donation Section -->
+    <section class="donate-section" id="donate">
+        <div class="section-container">
+            <div class="donate-grid">
+                
+                <!-- Left Details -->
+                <div class="donate-info reveal-fade-up">
+                    <div class="section-tag tag-accent">Support Us</div>
+                    <h2 class="section-title">Empower Teenagers to <br>Heal Bangalore</h2>
+                    <p class="donate-description">
+                        Every single rupee you donate goes directly into purchasing saplings, buying clean-up tools (shovels, gloves, bio-degradable garbage bags), and renting equipment for major lake cleanup activities. We are completely volunteer-run, meaning <strong>100% of donations are spent on the ground</strong>.
+                    </p>
+                    
+                    <!-- Crowdfund campaign progress -->
+                    <div class="crowdfund-status glass-panel">
+                        <div class="crowdfund-stats-row">
+                            <div>
+                                <span class="crowdfund-label">Raised So Far</span>
+                                <span class="crowdfund-value">₹1,85,400</span>
+                            </div>
+                            <div>
+                                <span class="crowdfund-label">Target Goal</span>
+                                <span class="crowdfund-value">₹5,00,000</span>
+                            </div>
+                        </div>
+                        <div class="cause-progress-bar">
+                            <div class="cause-progress-fill bg-accent glow-pulse" style="width: 37%"></div>
+                        </div>
+                        <div class="crowdfund-meta">
+                            <span>37% Raised</span>
+                            <span>142 Contributors</span>
+                        </div>
+                    </div>
+                    
+                    <div class="trust-badge-row">
+                        <div class="trust-badge">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Secure Payment via EaseBuzz</span>
+                        </div>
+                        <div class="trust-badge">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>100% On-Ground Impact</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Donation Form -->
+                <div class="donate-card-wrapper reveal-fade-up">
+                    <div class="donation-card glass-panel highlight-border glow-pulse">
+                        <h3 class="donation-header">Make a Contribution</h3>
+                        
+                        <!-- Donation Form -->
+                        <form id="donation-form" class="donation-form">
+                            <!-- Preset Amounts -->
+                            <div class="preset-label">Select Amount (INR)</div>
+                            <div class="amount-presets">
+                                <button type="button" class="preset-btn" data-value="100">₹100</button>
+                                <button type="button" class="preset-btn active" data-value="250">₹250</button>
+                                <button type="button" class="preset-btn" data-value="500">₹500</button>
+                                <button type="button" class="preset-btn" data-value="1000">₹1000</button>
+                                <button type="button" class="preset-btn custom-trigger" data-value="custom">Custom</button>
+                            </div>
+                            
+                            <!-- Custom Amount Input (Hidden unless Custom clicked) -->
+                            <div class="form-group custom-amount-container" id="custom-amount-container" style="display: none;">
+                                <label for="donate-amount-custom">Enter Custom Amount (₹)</label>
+                                <div class="input-icon-wrapper">
+                                    <span class="input-currency">₹</span>
+                                    <input type="number" id="donate-amount-custom" name="custom-amount" min="10" placeholder="Enter amount">
+                                </div>
+                            </div>
+                            
+                            <!-- Contact Details -->
+                            <div class="form-group">
+                                <label for="donate-name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="donate-name" name="name" required placeholder="eg. Karthik Rao">
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="donate-email">Email Address <span class="required">*</span></label>
+                                    <input type="email" id="donate-email" name="email" required placeholder="eg. karthik@gmail.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="donate-phone">WhatsApp/Phone <span class="required">*</span></label>
+                                    <input type="tel" id="donate-phone" name="phone" required placeholder="10-digit number">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="donate-message">Write a Note (Optional)</label>
+                                <textarea id="donate-message" name="message" rows="2" placeholder="Tell us why you are supporting Aghaz..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary donate-submit-btn" id="donate-submit-btn">
+                                <i class="fa-solid fa-heart"></i> Donate <span id="donate-btn-amount">₹250</span> Now
+                            </button>
+                            
+                            <p class="form-note">
+                                * Payments are initiated securely via EaseBuzz Payment Gateway. Hash calculation note: SHA512 hash is computed using client validation parameters.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Timeline -->
+    <section class="impact-section" id="impact">
+        <div class="section-container">
+            <div class="section-header text-center reveal-fade-up">
+                <div class="section-tag">Our History</div>
+                <h2 class="section-title">Milestones in Our Journey</h2>
+                <p class="section-subtitle">
+                    In a very short time, we have grown from an idea in a school canteen to a community network. Here's what we did:
+                </p>
+            </div>
+            
+            <!-- Horizontal Scroll Timeline container -->
+            <div class="timeline-container-outer reveal-fade-up">
+                <div class="timeline-scroll-helper">
+                    <i class="fa-solid fa-left-right"></i> Scroll horizontally to view
+                </div>
+                
+                <div class="timeline-wrapper-inner">
+                    <div class="timeline-progress-line" id="timeline-progress-line"></div>
+                    
+                    <div class="timeline-events">
+                        <!-- Event 1 -->
+                        <div class="timeline-event glass-panel">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Jan 2025</span>
+                            <h3>The Beginning</h3>
+                            <p>
+                                Five teenagers in Bangalore get tired of municipal complaints going unanswered. They decide to pool their pocket money and form "Aghaz."
+                            </p>
+                        </div>
+                        
+                        <!-- Event 2 -->
+                        <div class="timeline-event glass-panel">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Mar 2025</span>
+                            <h3>First Cleanup Drive</h3>
+                            <p>
+                                Cleared 400kg of plastic and organic waste from a blocked storm drain in HSR Layout with just 12 friends.
+                            </p>
+                        </div>
+                        
+                        <!-- Event 3 -->
+                        <div class="timeline-event glass-panel">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Jul 2025</span>
+                            <h3>1,000 Saplings</h3>
+                            <p>
+                                Organized a massive afforestation drive along the boundaries of Kasavanahalli Lake, planting native species.
+                            </p>
+                        </div>
+                        
+                        <!-- Event 4 -->
+                        <div class="timeline-event glass-panel">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">Jan 2026</span>
+                            <h3>50+ Volunteers</h3>
+                            <p>
+                                Reached a core operational strength of 50+ active weekend volunteers, managing two drives simultaneously.
+                            </p>
+                        </div>
+                        
+                        <!-- Event 5 -->
+                        <div class="timeline-event glass-panel">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">May 2026</span>
+                            <h3>Expanding in Schools</h3>
+                            <p>
+                                Launched youth-chapters in 5 CBSE schools in Bangalore, promoting active home-level waste segregation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="contact-grid">
+                
+                <!-- Contact info -->
+                <div class="contact-info reveal-fade-up">
+                    <div class="section-tag">Get in Touch</div>
+                    <h2 class="section-title">Let's Connect for <span class="gradient-text">the Environment</span></h2>
+                    <p class="contact-lead">
+                        Have questions, want to partner with us, or sponsor our tools? Drop a message.
+                    </p>
+                    
+                    <div class="contact-links">
+                        <a href="mailto:hello@aghazngo.org" class="contact-link-item">
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="link-label">Email Us</span>
+                                <span class="link-val">hello@aghazngo.org</span>
+                            </div>
+                        </a>
+                        
+                        <a href="https://wa.me/919900000000" target="_blank" class="contact-link-item">
+                            <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+                            <div>
+                                <span class="link-label">WhatsApp Helpline</span>
+                                <span class="link-val">+91 99000 00000</span>
+                            </div>
+                        </a>
+                        
+                        <div class="contact-link-item">
+                            <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span class="link-label">Location</span>
+                                <span class="link-val">Jayanagar, Bangalore, KA, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links-wrapper">
+                        <h4>Follow Our Movement</h4>
+                        <div class="social-icons">
+                            <a href="https://instagram.com/aghazngo" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://wa.me/919900000000" target="_blank" aria-label="WhatsApp Group"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="mailto:hello@aghazngo.org" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper reveal-fade-up">
+                    <div class="contact-form-card glass-panel">
+                        <h3>Send a Message</h3>
+                        
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">Name <span class="required">*</span></label>
+                                <input type="text" id="contact-name" name="name" required placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email <span class="required">*</span></label>
+                                <input type="email" id="contact-email" name="email" required placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Message <span class="required">*</span></label>
+                                <textarea id="contact-message" name="message" rows="4" required placeholder="What would you like to say or ask?"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary" style="width: 100%;">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-branding">
+                    <a href="#home" class="footer-logo">
+                        <img src="assets/logo.png" alt="Aghaz NGO Logo" class="footer-logo-img">
+                        <span>AGHAZ <span class="accent-text">NGO</span></span>
+                    </a>
+                    <p class="footer-tagline">"Empowering Communities for a Beginning."</p>
+                    <p class="footer-about-brief">
+                        A youth-led, teenage-founded ecological brigade based in Bangalore. Fighting environmental degradation one drive at a time. Established 2025.
+                    </p>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Story</a></li>
+                        <li><a href="#problem">The Problem</a></li>
+                        <li><a href="#causes">Our Programs</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Legals & Trust</h4>
+                    <ul>
+                        <li><a href="#donate">EaseBuzz Payments</a></li>
+                        <li><a href="#about">Our Credentials</a></li>
+                        <li><a href="#contact">Contact Desk</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Aghaz NGO. All rights reserved. Founded 2025 by teens. Empowering Communities for a Beginning.</p>
+                <p class="designed-by">Designed with 💚 for clean cities.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/easebuzz.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

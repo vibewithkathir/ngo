@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Registration | Aghaz NGO Bangalore</title>
+    <meta name="description" content="Join Aghaz NGO environmental brigade in Bangalore. No experience needed. Help us plant trees, clean lakes, and raise awareness. Apply today.">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    
+    <!-- Design Fonts & Icon Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/volunteer.css">
+</head>
+<body>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html#home" class="nav-logo">
+                <img src="assets/logo.png" alt="Aghaz NGO Logo" class="logo-img">
+                <span class="logo-text">AGHAZ <span class="logo-subtext">NGO</span></span>
+            </a>
+            
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="index.html#problem" class="nav-link">Crisis</a></li>
+                <li class="nav-item"><a href="index.html#causes" class="nav-link">Causes</a></li>
+                <li class="nav-item"><a href="index.html#donate" class="nav-link">Donate</a></li>
+                <li class="nav-item"><a href="#" class="nav-link active">Volunteer</a></li>
+                <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="index.html#donate" class="btn-primary nav-cta">Donate Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Volunteer Hero Section -->
+    <header class="volunteer-hero">
+        <canvas id="wave-canvas" class="wave-canvas"></canvas>
+        <div class="gradient-overlay"></div>
+        
+        <div class="volunteer-hero-container reveal-fade-up">
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Volunteer</span>
+            </nav>
+            <h1 class="hero-title">Be the Change <br><span class="gradient-text">Bangalore Needs</span></h1>
+            <p class="hero-subtext">
+                No experience needed. No degree required. Just show up with heart, and let's work on the ground together.
+            </p>
+            <a href="#roles-section" class="btn-primary"><i class="fa-solid fa-magnifying-glass"></i> Explore Roles</a>
+        </div>
+    </header>
+
+    <!-- Why Volunteer? -->
+    <section class="benefits-section">
+        <div class="section-container">
+            <div class="section-header text-center reveal-fade-up">
+                <div class="section-tag">Why Join?</div>
+                <h2 class="section-title">What's in It for You</h2>
+                <p class="section-subtitle">
+                    Volunteering with Aghaz is not just about cleanups. It is an opportunity to grow, connect, and lead.
+                </p>
+            </div>
+            
+            <div class="benefits-grid reveal-stagger">
+                <!-- Benefit 1 -->
+                <div class="benefit-card glass-panel">
+                    <div class="benefit-icon"><i class="fa-solid fa-earth-asia"></i></div>
+                    <h3>Make Real Impact</h3>
+                    <p>
+                        Your weekend can literally plant 50 trees or extract 100kg of plastics from Bangalore's lakes. You will see the physical change you create.
+                    </p>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="benefit-card glass-panel">
+                    <div class="benefit-icon"><i class="fa-solid fa-people-group"></i></div>
+                    <h3>Build Your Tribe</h3>
+                    <p>
+                        Meet like-minded, ambitious teenagers and young people in Bangalore. Form friendships that share your values and drive.
+                    </p>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="benefit-card glass-panel">
+                    <div class="benefit-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>Get Certified</h3>
+                    <p>
+                        Receive official volunteer performance certificates to bolster your portfolio, college applications, or resume.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Roles Available -->
+    <section class="roles-section" id="roles-section">
+        <div class="section-container">
+            <div class="section-header text-center reveal-fade-up">
+                <div class="section-tag">Explore Opportunities</div>
+                <h2 class="section-title">Find Your Calling</h2>
+                <p class="section-subtitle">
+                    Select a role that matches your skills, interests, and time. Click "Apply" to select it in the form.
+                </p>
+            </div>
+            
+            <div class="roles-grid reveal-stagger">
+                <!-- Role 1 -->
+                <div class="role-card glass-panel" data-role="field">
+                    <div class="role-header">
+                        <div class="role-icon"><i class="fa-solid fa-tree"></i></div>
+                        <h3>Field Volunteer</h3>
+                    </div>
+                    <p class="role-description">
+                        Plantation drives, trash cleanup campaigns, and on-ground logistics. Physically demanding but extremely rewarding.
+                    </p>
+                    <div class="role-meta">
+                        <span><i class="fa-regular fa-clock"></i> 2–4 hrs/week (Weekends)</span>
+                        <button class="role-apply-btn" data-role-id="field-volunteer">Apply for Role</button>
+                    </div>
+                </div>
+                
+                <!-- Role 2 -->
+                <div class="role-card glass-panel" data-role="content">
+                    <div class="role-header">
+                        <div class="role-icon"><i class="fa-solid fa-camera"></i></div>
+                        <h3>Content Creator</h3>
+                    </div>
+                    <p class="role-description">
+                        Documenting weekend drives with photos/videos, drafting captions, and managing social media outreach (Instagram/YouTube Reels).
+                    </p>
+                    <div class="role-meta">
+                        <span><i class="fa-regular fa-clock"></i> 2–4 hrs/week (Flexible)</span>
+                        <button class="role-apply-btn" data-role-id="content-creator">Apply for Role</button>
+                    </div>
+                </div>
+                
+                <!-- Role 3 -->
+                <div class="role-card glass-panel" data-role="design">
+                    <div class="role-header">
+                        <div class="role-icon"><i class="fa-solid fa-palette"></i></div>
+                        <h3>Graphic Designer</h3>
+                    </div>
+                    <p class="role-description">
+                        Designing event posters, banners, educational toolkits, and infographics using Canva, Figma, or Illustrator.
+                    </p>
+                    <div class="role-meta">
+                        <span><i class="fa-regular fa-clock"></i> 2–4 hrs/week (Flexible)</span>
+                        <button class="role-apply-btn" data-role-id="graphic-designer">Apply for Role</button>
+                    </div>
+                </div>
+                
+                <!-- Role 4 -->
+                <div class="role-card glass-panel" data-role="data">
+                    <div class="role-header">
+                        <div class="role-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Data & Research</h3>
+                    </div>
+                    <p class="role-description">
+                        Tracking environmental metrics (air/water indexes), compiling reports for local authorities, and research.
+                    </p>
+                    <div class="role-meta">
+                        <span><i class="fa-regular fa-clock"></i> 3–5 hrs/week (Flexible)</span>
+                        <button class="role-apply-btn" data-role-id="data-research">Apply for Role</button>
+                    </div>
+                </div>
+                
+                <!-- Role 5 -->
+                <div class="role-card glass-panel" data-role="ambassador">
+                    <div class="role-header">
+                        <div class="role-icon"><i class="fa-solid fa-school"></i></div>
+                        <h3>School Ambassador</h3>
+                    </div>
+                    <p class="role-description">
+                        Representing Aghaz inside your school/college. Setting up environment clubs and organizing plastic-collection drives.
+                    </p>
+                    <div class="role-meta">
+                        <span><i class="fa-regular fa-clock"></i> 1–2 hrs/week (Flexible)</span>
+                        <button class="role-apply-btn" data-role-id="school-ambassador">Apply for Role</button>
+                    </div>
+                </div>
+                
+                <!-- Role 6 -->
+                <div class="role-card glass-panel" data-role="tech">
+                    <div class="role-header">
+                        <div class="role-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Web & Tech</h3>
+                    </div>
+                    <p class="role-description">
+                        Building features for the Aghaz portal, configuring forms, maintaining donor dashboards, and coding web solutions.
+                    </p>
+                    <div class="role-meta">
+                        <span><i class="fa-regular fa-clock"></i> 2–4 hrs/week (Flexible)</span>
+                        <button class="role-apply-btn" data-role-id="web-tech">Apply for Role</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Volunteer Multi-Step Form Section -->
+    <section class="form-section" id="apply-form-section">
+        <div class="section-container">
+            
+            <div class="form-container-box glass-panel reveal-fade-up" id="form-container-box">
+                <!-- Form Wizard Progress Bar -->
+                <div class="wizard-header">
+                    <h3>Volunteer Application</h3>
+                    <div class="wizard-progress-wrapper">
+                        <div class="wizard-steps-indicator">
+                            <span class="step-num active" id="step-indicator-1">1</span>
+                            <span class="step-line" id="step-line-1"></span>
+                            <span class="step-num" id="step-indicator-2">2</span>
+                            <span class="step-line" id="step-line-2"></span>
+                            <span class="step-num" id="step-indicator-3">3</span>
+                        </div>
+                        <div class="wizard-text-step" id="wizard-text-step">Step 1 of 3: Personal Information</div>
+                    </div>
+                </div>
+                
+                <form id="volunteer-form" class="volunteer-form">
+                    
+                    <!-- STEP 1: Personal Info -->
+                    <div class="form-step-pane active" id="step-pane-1">
+                        <div class="pane-grid">
+                            <div class="form-group full-width">
+                                <label for="v-name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="v-name" name="name" required placeholder="Enter your full name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="v-age">Age <span class="required">*</span></label>
+                                <select id="v-age" name="age" required>
+                                    <option value="" disabled selected>Select age group</option>
+                                    <option value="under-14">Under 14</option>
+                                    <option value="14-17">14 – 17 (Teenager)</option>
+                                    <option value="18-21">18 – 21</option>
+                                    <option value="22-25">22 – 25</option>
+                                    <option value="26-plus">26+</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="v-gender">Gender (Optional)</label>
+                                <select id="v-gender" name="gender">
+                                    <option value="" disabled selected>Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="non-binary">Non-binary</option>
+                                    <option value="prefer-not">Prefer not to say</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="v-email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="v-email" name="email" required placeholder="name@domain.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="v-phone">WhatsApp Number <span class="required">*</span></label>
+                                <input type="tel" id="v-phone" name="phone" required placeholder="10-digit mobile number">
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label for="v-locality">Area / Locality in Bangalore <span class="required">*</span></label>
+                                <input type="text" id="v-locality" name="locality" required placeholder="eg. Indiranagar, Jayanagar, HSR Layout">
+                            </div>
+                        </div>
+                        
+                        <div class="form-navigation">
+                            <button type="button" class="btn-primary next-step-btn" data-next="2">
+                                Next Step <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- STEP 2: Interests -->
+                    <div class="form-step-pane" id="step-pane-2">
+                        <!-- Role Checkboxes -->
+                        <div class="form-group">
+                            <label>Which roles interest you? (Select all that apply) <span class="required">*</span></label>
+                            <div class="checkbox-group-grid">
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="roles" value="field-volunteer" id="checkbox-field-volunteer">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label">Field Volunteer 🌳</span>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="roles" value="content-creator" id="checkbox-content-creator">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label">Content Creator 📸</span>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="roles" value="graphic-designer" id="checkbox-graphic-designer">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label">Graphic Designer 🎨</span>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="roles" value="data-research" id="checkbox-data-research">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label">Data & Research 📊</span>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="roles" value="school-ambassador" id="checkbox-school-ambassador">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label">School Ambassador 🏫</span>
+                                </label>
+                                <label class="checkbox-card">
+                                    <input type="checkbox" name="roles" value="web-tech" id="checkbox-web-tech">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label">Web & Tech 💻</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="pane-grid" style="margin-top: 24px;">
+                            <div class="form-group">
+                                <label for="v-source">How did you hear about us? <span class="required">*</span></label>
+                                <select id="v-source" name="source" required>
+                                    <option value="" disabled selected>Select option</option>
+                                    <option value="instagram">Instagram</option>
+                                    <option value="whatsapp">WhatsApp Group</option>
+                                    <option value="friend">Friend / Peer</option>
+                                    <option value="school">School Campaign</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Are you currently a student? <span class="required">*</span></label>
+                                <div class="toggle-switch-wrapper">
+                                    <span class="toggle-label">No</span>
+                                    <label class="switch">
+                                        <input type="checkbox" id="v-student-toggle" name="is_student" checked>
+                                        <span class="slider round"></span>
+                                    </label>
+                                    <span class="toggle-label">Yes</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Student Conditional Block -->
+                            <div class="form-group full-width conditional-block" id="student-details-block">
+                                <div class="pane-grid" style="padding: 0;">
+                                    <div class="form-group">
+                                        <label for="v-school">School / College Name</label>
+                                        <input type="text" id="v-school" name="school_name" placeholder="eg. Delhi Public School">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="v-grade">Class / Academic Year</label>
+                                        <input type="text" id="v-grade" name="class_year" placeholder="eg. Grade 11, B.Sc 2nd Year">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Languages -->
+                            <div class="form-group full-width">
+                                <label>Languages you are comfortable in</label>
+                                <div class="checkbox-row">
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="languages" value="english" checked> English
+                                    </label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="languages" value="kannada"> Kannada
+                                    </label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="languages" value="hindi"> Hindi
+                                    </label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="languages" value="tamil"> Tamil
+                                    </label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="languages" value="other"> Other
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <!-- Availability -->
+                            <div class="form-group full-width">
+                                <label>Availability (Select all that apply) <span class="required">*</span></label>
+                                <div class="checkbox-row">
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="availability" value="weekday-mornings"> Weekday Mornings
+                                    </label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="availability" value="weekday-evenings"> Weekday Evenings
+                                    </label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="availability" value="weekend-mornings" checked> Weekend Mornings
+                                    </label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="availability" value="weekend-afternoons" checked> Weekend Afternoons
+                                    </label>
+                                    <label class="checkbox-inline">
+                                        <input type="checkbox" name="availability" value="flexible"> Flexible
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-navigation">
+                            <button type="button" class="btn-secondary prev-step-btn" data-prev="1">
+                                <i class="fa-solid fa-arrow-left"></i> Previous
+                            </button>
+                            <button type="button" class="btn-primary next-step-btn" data-next="3">
+                                Next Step <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- STEP 3: Your Story -->
+                    <div class="form-step-pane" id="step-pane-3">
+                        <div class="pane-grid">
+                            <div class="form-group full-width">
+                                <div class="label-with-counter">
+                                    <label for="v-story">Why do you want to volunteer with Aghaz? <span class="required">*</span></label>
+                                    <span class="char-counter"><span id="char-count">0</span> / 300</span>
+                                </div>
+                                <textarea id="v-story" name="story" rows="4" maxlength="300" required placeholder="Write a short note on what drives you to join us..."></textarea>
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label>Do you have any prior volunteering or activism experience?</label>
+                                <div class="toggle-switch-wrapper" style="margin-bottom: 12px;">
+                                    <span class="toggle-label">No</span>
+                                    <label class="switch">
+                                        <input type="checkbox" id="v-experience-toggle" name="has_experience">
+                                        <span class="slider round"></span>
+                                    </label>
+                                    <span class="toggle-label">Yes</span>
+                                </div>
+                                
+                                <input type="text" id="v-experience-details" name="experience_details" placeholder="Briefly describe your past experience..." style="display: none;">
+                            </div>
+                            
+                            <!-- Tags Input -->
+                            <div class="form-group full-width">
+                                <label>Any skills or tools you bring? (Press Enter or comma to add tags)</label>
+                                <div class="tags-input-container" id="tags-input-container">
+                                    <span class="tag-badge">Canva <i class="fa-solid fa-xmark remove-tag"></i></span>
+                                    <span class="tag-badge">Public Speaking <i class="fa-solid fa-xmark remove-tag"></i></span>
+                                    <input type="text" id="v-skills-input" placeholder="Type and hit enter (eg. Photography, Coding, Gardening)">
+                                </div>
+                                <input type="hidden" id="v-skills-hidden" name="skills" value="Canva,Public Speaking">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="v-emergency-name">Emergency Contact Name <span class="required">*</span></label>
+                                <input type="text" id="v-emergency-name" name="emergency_name" required placeholder="Name of parent/guardian">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="v-emergency-phone">Emergency Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="v-emergency-phone" name="emergency_phone" required placeholder="Mobile number">
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label class="checkbox-card agreement-card">
+                                    <input type="checkbox" name="agreement" required>
+                                    <span class="checkbox-custom"></span>
+                                    <span class="checkbox-label" style="font-size: 14px;">
+                                        I commit to showing up on time, being respectful to community members, and giving my best. <span class="required">*</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-navigation">
+                            <button type="button" class="btn-secondary prev-step-btn" data-prev="2">
+                                <i class="fa-solid fa-arrow-left"></i> Previous
+                            </button>
+                            <button type="submit" class="btn-primary submit-form-btn" id="volunteer-submit-btn">
+                                <i class="fa-solid fa-seedling"></i> Join the Movement 🌱
+                            </button>
+                        </div>
+                    </div>
+                </form>
+                
+                <!-- SUCCESS SCREEN (Hidden by default) -->
+                <div class="success-screen" id="success-screen" style="display: none;">
+                    <div class="success-visual">
+                        <!-- CSS animated Sprouting plant logo SVG -->
+                        <svg viewBox="0 0 100 100" class="sprout-svg">
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="var(--color-teal)" stroke-width="2"/>
+                            <!-- Dirt ground -->
+                            <path d="M25,75 Q50,70 75,75" stroke="var(--color-primary-dark)" stroke-width="4" stroke-linecap="round"/>
+                            <!-- Sprout stem -->
+                            <path class="sprout-stem" d="M50,72 Q48,50 50,30" fill="none" stroke="var(--color-teal)" stroke-width="4" stroke-linecap="round"/>
+                            <!-- Leaves -->
+                            <path class="sprout-leaf-left" d="M49,45 C35,40 32,25 48,35 Z" fill="var(--color-teal)"/>
+                            <path class="sprout-leaf-right" d="M51,40 C65,35 68,20 52,30 Z" fill="var(--color-accent)"/>
+                        </svg>
+                    </div>
+                    
+                    <h2 class="success-title">Application Submitted!</h2>
+                    <p class="success-message" id="success-message">
+                        Welcome to Aghaz, Zainab! 🌿 We've received your registration, and our team will reach out on WhatsApp within 48 hours. Together, we begin.
+                    </p>
+                    
+                    <div class="share-actions">
+                        <p>Spread the word and invite other young changemakers:</p>
+                        <a href="#" id="wa-share-btn" target="_blank" class="btn-primary wa-share-btn">
+                            <i class="fa-brands fa-whatsapp"></i> Share on WhatsApp
+                        </a>
+                        <a href="index.html" class="btn-secondary" style="margin-top: 12px;">
+                            <i class="fa-solid fa-house"></i> Back to Homepage
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-branding">
+                    <a href="index.html#home" class="footer-logo">
+                        <img src="assets/logo.png" alt="Aghaz NGO Logo" class="footer-logo-img">
+                        <span>AGHAZ <span class="accent-text">NGO</span></span>
+                    </a>
+                    <p class="footer-tagline">"Empowering Communities for a Beginning."</p>
+                    <p class="footer-about-brief">
+                        A youth-led, teenage-founded ecological brigade based in Bangalore. Fighting environmental degradation one drive at a time. Established 2025.
+                    </p>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About Story</a></li>
+                        <li><a href="index.html#problem">The Problem</a></li>
+                        <li><a href="index.html#causes">Our Programs</a></li>
+                        <li><a href="index.html#donate">Donate</a></li>
+                        <li><a href="#">Volunteer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4>Legals & Trust</h4>
+                    <ul>
+                        <li><a href="index.html#donate">EaseBuzz Payments</a></li>
+                        <li><a href="index.html#about">Our Credentials</a></li>
+                        <li><a href="index.html#contact">Contact Desk</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Aghaz NGO. All rights reserved. Founded 2025 by teens. Empowering Communities for a Beginning.</p>
+                <p class="designed-by">Designed with 💚 for clean cities.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/volunteer.js"></script>
+</body>
+</html>
